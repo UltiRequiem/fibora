@@ -2,7 +2,7 @@ use clap::Parser;
 use fibora::fibonacci;
 
 #[derive(Debug, Parser)]
-#[clap(author = "Eliaz Bobadilla", version = "1.2.0", about = "Fibonacci CLI Utilities.", long_about = None)]
+#[clap(author = "Eliaz Bobadilla", version, about = "Fibonacci CLI Utilities.", long_about = None)]
 struct Cli {
     number: usize,
 }

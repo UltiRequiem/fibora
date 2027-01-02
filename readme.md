@@ -43,7 +43,7 @@ If you want to hurry me up a bit
 Consider [supporting me on Patreon](https://patreon.com/UltiRequiem) if you like
 my work 🙏
 
-Don't forget to start the repo ⭐
+Don't forget to star the repo ⭐
 
 ## Versioning
 

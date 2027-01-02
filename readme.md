@@ -52,7 +52,7 @@ the [tags](https://github.com/UltiRequiem/timezones/tags) 🏷️
 
 ## Authors
 
-[Eliaz Bobadilla](https://ultirequiem.com) - Creator and Maintainer 💪
+[Eliaz Bobadilla](https://ultirequiem.xyz) - Creator and Maintainer 💪
 
 See also the full list of
 [contributors](https://github.com/UltiRequiem/fibora/contributors) who
